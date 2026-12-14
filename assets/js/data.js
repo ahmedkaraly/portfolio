@@ -28,6 +28,278 @@ window.PORTFOLIO_DATA = {
     bioAr: "أكثر من 20 عام من الخبرة الإبداعية في تصميم وانتاج الدروع التذكارية وأجنحة المعارض الدولية لكبرى الشركات والوزارات في مصر والسعودية والإمارات وقطر، مع إخراج بصري واقعي وضبط احترافي للإضاءة والمواد.",
     bioEn: "Over 20 years of creative experience in the design and production of commemorative trophies and international exhibition pavilions for major corporations and ministries across Egypt, Saudi Arabia, UAE, and Qatar, with photorealistic visualization and professional lighting control."
   },
+  cv: {
+    ar: {
+      modalTitle: "السيرة الذاتية المهنية",
+      modalSub: "أحمد صلاح قرعلي • مدير إنتاج دعاية وإعلان وتنظيم معارض",
+      name: "أحمد صلاح قرعلي",
+      secondaryName: "Ahmed Salah Karaly",
+      headline: "مدير إنتاج دعاية وإعلان وتنظيم معارض",
+      monogramSub: "Graphic Designer & Product Design",
+      educationLabel: "المؤهل الدراسي",
+      educationDegree: "بكالوريوس فنون جميلة — جامعة المنيا",
+      educationDept: "قسم جرافيك • شعبة فنون الكتاب",
+      educationGrades: "التقدير العام: جيد • مشروع التخرج: جيد",
+      phoneLabel: "الهاتف والواتساب",
+      phoneDisplay: "010 30 77 10 69",
+      phoneHref: "tel:00201030771069",
+      email: "ahmedkaraly@gmail.com",
+      behanceLabel: "behance.net/ahmedkaraly",
+      behanceUrl: "https://www.behance.net/ahmedkaraly",
+      portfolioLabel: "ahmedkaraly.github.io/portfolio",
+      portfolioUrl: "https://ahmedkaraly.github.io/portfolio/#home",
+      summaryTitle: "الخبرات الشخصية",
+      summaryHeadline: "مهندس إنتاج وتصميم ثلاثي وثنائي الأبعاد (3D & 2D Designer)",
+      summaryText: "مبدع ودقيق التفاصيل، بخبرة واسعة موثقة تمتد لأكثر من 22 عاماً في تصميم وإنتاج الدروع التذكارية والمجسمات والهدايا الدعائية، وأجنحة المعارض والفعاليات، وتشكيل المعادن والمطبوعات والتغليف.",
+      experienceTitle: "المسار المهني والخبرات",
+      experiences: [
+        {
+          badge: "خبرة 22 عاماً",
+          title: "مهندس تصميم وإنتاج دروع تذكارية ومجسمات وهدايا دعائية",
+          org: "مدير إنتاج وتصميم معارض ودعاية وإعلان وتشكيل معادن",
+          desc: "قيادة شاملة لدورة التصميم والإنتاج للمعارض الدولية والدروع التذكارية والمجسمات والهدايا البروتوكولية وتشكيل المعادن."
+        },
+        {
+          badge: "إدارة وتصميم",
+          title: "مدير قسم التصميم: مطبوعات وتغليف كرتون والأكياس البلاستيك",
+          org: "تطوير المنتجات والعبوات التجارية",
+          desc: "إدارة التصميمات والمطبوعات التجارية، وعلب التغليف الكرتونية، والأكياس البلاستيكية، ومنصات عرض نقاط البيع."
+        },
+        {
+          badge: "2008 – 2022",
+          title: "مصمم – مهندس إنتاج دعاية وإعلان وتشكيل معادن",
+          org: "شركة الصناعات المعدنية والذهبية والفضية - شارات (إحدى مشروعات مؤسسة الملك فيصل الخيرية)",
+          desc: "تصميم وتنفيذ المطبوعات (أغلفة كتب، برشورات، بوسترات) من 2008 حتى 2022، وتصميم وإنتاج الدروع التذكارية والمجسمات والأعمال النحاسية وتشغيل ماكينات الليزر."
+        },
+        {
+          badge: "خبرة متخصصة",
+          title: "مهندس ديكور في مجال ديكور الرسوم المتحركة",
+          org: "تصميم وتنفيذ الديكورات والخلفيات الفنية",
+          desc: "تصميم الديكورات الفراغية والمجسمات البيئية المتخصصة لأعمال الرسوم المتحركة."
+        },
+        {
+          badge: "2004 – 2008",
+          title: "رئيس قسم التصميم / مدير تنفيذي",
+          org: "وكالة المسيرة للدعاية والإعلان",
+          desc: "الإشراف الكامل على تنفيذ الدروع التذكارية، المجسمات، الاستيكر والمطبوعات، واللوحات المعدنية والواجهات والحروف البارزة."
+        },
+        {
+          badge: "منذ 2 / 1999",
+          title: "مصمم جرافيك في مجال الدعاية والإعلان",
+          org: "شركة الهدى للدعاية والإعلان (المنيا) • شركة Shersher Print (الإسكندرية) • شركة Art Line (القاهرة)",
+          desc: "تصميم الجرافيك وأعمال الديكور والجداريات بالمنيا، والمطبوعات والتجهيزات الإعلانية بالإسكندرية والقاهرة."
+        }
+      ],
+      responsibilitiesTitle: "المهام والمسؤوليات الرئيسية",
+      responsibilities: [
+        {
+          title: "تصميم الهدايا الدعائية والمجسمات والدروع التذكارية",
+          desc: "ابتكار تصاميم تذكارية ومجسمات فاخرة تعكس الهوية الرسمية والاحترافية."
+        },
+        {
+          title: "تصميم المعارض والفعاليات والمساحات التجارية ذات الهوية البصرية",
+          desc: "القدرة على تحويل الأفكار الإبداعية إلى واقع ملموس، مع ربط التصميم الجذاب بدقة التنفيذ الصناعي والإنتاجي عالية الجودة لمنصات المعارض، وحدات العرض التجارية، والمساحات ذات الهوية الخاصة."
+        },
+        {
+          title: "ابتكار وتطوير تصاميم وعروض واقعية (3D Renderings)",
+          desc: "بناء تصورات ثلاثية الأبعاد واقعية عالية الدقة تبرز الخامات والإضاءة قبل الإنتاج."
+        },
+        {
+          title: "الدقة الفنية والتقنية (Production-ready)",
+          desc: "إعداد الرسومات الهندسية والتقنية، الأبعاد الدقيقة، وملفات جاهزة للإنتاج."
+        },
+        {
+          title: "تكييف التصاميم",
+          desc: "تعديل وتطوير التصاميم لتلائم مختلف المساحات ومتطلبات العملاء الخاصة."
+        },
+        {
+          title: "التنسيق والعمل الجماعي",
+          desc: "التعاون الفعّال مع فرق إدارة المشاريع وخطوط الإنتاج لضمان خروج العمل بأفضل جودة وفي الوقت المحدد."
+        },
+        {
+          title: "التصنيع",
+          desc: "فهم عميق لمواد الإنتاج، عمليات التصنيع، والتفاصيل الهندسية."
+        }
+      ],
+      toolsTitle: "البرامج الهندسية والتصميمية",
+      tools: [
+        { name: "CINEMA 4D", level: "نمذجة ورندر 3D واقعي" },
+        { name: "PHOTOSHOP", level: "معالجة وإخراج بصري متقدم" },
+        { name: "CORELDRAW", level: "فيكتور وتجهيز ماكينات الليزر" },
+        { name: "ILLUSTRATOR", level: "الهوية البصرية والمطبوعات" }
+      ],
+      expertiseAreasTitle: "مجالات الخبرات",
+      expertiseAreas: [
+        "تصميم وتصنيع وتنفيذ بوثات وأجنحة المعارض والمؤتمرات.",
+        "تصنيع الكاونترات ومنصات العرض ووحدات عرض المنتجات.",
+        "تنفيذ الأكشاك والعربات الدعائية.",
+        "تصنيع الهدايا الدعائية والبوكسات والمنتجات المخصصة.",
+        "تنفيذ اللوحات والمجسمات والديكورات الدعائية.",
+        "تجهيز الأركان التجارية وأعمال الـ Fit-Out.",
+        "التعامل مع خامات وتقنيات التصنيع المختلفة مثل الخشب والأكريليك والحديد."
+      ],
+      productionDutiesTitle: "مهام الخبرات وإدارة الإنتاج",
+      productionDuties: [
+        "إدارة دورة الإنتاج بالكامل من استلام الطلب وحتى التسليم النهائي.",
+        "حساب تكاليف التصنيع والخامات والعمالة وتحديد أسعار التنفيذ.",
+        "إعداد جداول الإنتاج وجدولة الطلبات ومواعيد التسليم.",
+        "إدارة فرق العمل والورش والفنيين والموردين.",
+        "متابعة التصميمات والمخططات التنفيذية والتأكد من مطابقتها للمطلوب.",
+        "مراقبة جودة التنفيذ وتقليل الهالك والمخزون والتكاليف.",
+        "إدارة عدة مشاريع وطلبات في وقت واحد بكفاءة."
+      ],
+      personalSkillsTitle: "المهارات الشخصية",
+      personalSkills: [
+        "شخصية قيادية وقدرة على حل المشكلات ومتابعة التنفيذ حتى التسليم.",
+        "إدارة تطوير المنتجات والعروض الدعائية.",
+        "إدارة الهالك والمخزون وتطويره في خطوط إنتاج أخرى.",
+        "إدارة إنتاج منتجات الدعاية والإعلان والتجهيزات الدعائية.",
+        "خبرة شاملة في المجالات المذكورة، وليس مجالاً واحداً فقط.",
+        "القدرة على حساب التكاليف وإعداد عروض الأسعار.",
+        "إجادة تنظيم وجدولة الطلبات وإدارة فرق الإنتاج."
+      ],
+      traitsTitle: "السمات الشخصية",
+      traitsText: "حس إبداعي عالي، اهتمام فائق بالتفاصيل، ومقدرة ممتازة على الالتزام بالمواعيد النهائية وترتيب المهام والتطوير المستمر.",
+      printBtn: "🖨️ طباعة السيرة الذاتية (Print CV)",
+      whatsappBtn: "تواصل مباشر عبر واتساب 💬",
+      whatsappText: "مرحباً أ. أحمد قرعلي، اطلعت على سيرتك الذاتية وأرغب في التواصل بخصوص مشروع."
+    },
+    en: {
+      modalTitle: "Curriculum Vitae (CV)",
+      modalSub: "Ahmed Salah Karaly • Advertising Production & Exhibition Management Director",
+      name: "Ahmed Salah Karaly",
+      secondaryName: "أحمد صلاح قرعلي",
+      headline: "Advertising Production & Exhibition Management Director",
+      monogramSub: "Graphic Designer & Product Design",
+      educationLabel: "Education",
+      educationDegree: "Bachelor of Fine Arts — Minia University",
+      educationDept: "Graphic Department • Book Arts Division",
+      educationGrades: "Overall Grade: Good • Graduation Project: Good",
+      phoneLabel: "Phone & WhatsApp",
+      phoneDisplay: "010 30 77 10 69",
+      phoneHref: "tel:00201030771069",
+      email: "ahmedkaraly@gmail.com",
+      behanceLabel: "behance.net/ahmedkaraly",
+      behanceUrl: "https://www.behance.net/ahmedkaraly",
+      portfolioLabel: "ahmedkaraly.github.io/portfolio",
+      portfolioUrl: "https://ahmedkaraly.github.io/portfolio/#home",
+      summaryTitle: "Personal Profile",
+      summaryHeadline: "3D & 2D Production and Design Engineer",
+      summaryText: "Creative and detail-oriented designer & production engineer with over 22 years of documented experience in commemorative trophies, 3D models & promotional gifts, exhibition pavilions, metal forming, commercial print media, and packaging.",
+      experienceTitle: "Career History & Key Roles",
+      experiences: [
+        {
+          badge: "22 Years Exp.",
+          title: "Design & Production Engineer – Commemorative Trophies, 3D Models & Promotional Gifts",
+          org: "Production & Design Director – Exhibitions, Advertising & Metal Forming",
+          desc: "End-to-end leadership of design and manufacturing cycles for international exhibition pavilions, royal commemorative trophies, custom sculptures, and metal fabrication."
+        },
+        {
+          badge: "Design Mgmt.",
+          title: "Head of Design Department: Print Media, Carton Packaging & Plastic Bags",
+          org: "Commercial Packaging & Product Presentation",
+          desc: "Managing design pipelines for commercial print deliverables, carton packaging boxes, plastic bags, and point-of-sale retail displays."
+        },
+        {
+          badge: "2008 – 2022",
+          title: "Designer & Production Engineer – Advertising & Metal Forming",
+          org: "Metallic, Gold & Silver Industries Co. – Sharat (A Project of King Faisal Foundation)",
+          desc: "Print production (book covers, brochures, posters) from 2008 to 2022, plus designing and manufacturing commemorative trophies, 3D models, brass/copper works, and laser CNC operations."
+        },
+        {
+          badge: "Specialized",
+          title: "Set & Decor Engineer – Animation Production",
+          org: "Environmental & Spatial Decor Design",
+          desc: "Designing specialized 3D physical/scenic sets and decor environments for animation productions."
+        },
+        {
+          badge: "2004 – 2008",
+          title: "Head of Design Department / Executive Director",
+          org: "Al-Maseera Advertising Agency",
+          desc: "Directed production of commemorative trophies, 3D models, stickers & print media, metal signage, exterior facades, and 3D illuminated letters."
+        },
+        {
+          badge: "Since Feb 1999",
+          title: "Graphic Designer – Advertising & Publicity",
+          org: "Al-Huda Advertising (Minia) • Shersher Print (Alexandria) • Art Line (Cairo)",
+          desc: "Graphic design, interior decor & wall murals in Minia, and commercial print & advertising fabrication in Alexandria and Cairo."
+        }
+      ],
+      responsibilitiesTitle: "Key Tasks & Responsibilities",
+      responsibilities: [
+        {
+          title: "Promotional Gifts, 3D Models & Commemorative Trophies",
+          desc: "Crafting bespoke executive gifts, sovereign trophies, and artistic sculptures."
+        },
+        {
+          title: "Exhibitions, Events & Branded Commercial Spaces",
+          desc: "Transforming creative concepts into tangible reality by linking compelling design with high-precision industrial production for exhibition booths, retail display units, and branded spaces."
+        },
+        {
+          title: "3D Concepts & Photorealistic Renderings",
+          desc: "Innovating and developing realistic 3D visual presentations showcasing lighting and materials prior to manufacturing."
+        },
+        {
+          title: "Technical & Production-Ready Precision",
+          desc: "Preparing detailed engineering and technical drawings, exact dimensions, and production-ready manufacturing files."
+        },
+        {
+          title: "Design Adaptation",
+          desc: "Modifying and scaling designs seamlessly to suit varied floor spaces and bespoke client specifications."
+        },
+        {
+          title: "Coordination & Teamwork",
+          desc: "Collaborating closely with project management teams and production lines to deliver top quality on schedule."
+        },
+        {
+          title: "Manufacturing Mastery",
+          desc: "Deep expertise in production materials, fabrication processes, and mechanical/engineering details."
+        }
+      ],
+      toolsTitle: "Software & Design Tools",
+      tools: [
+        { name: "CINEMA 4D", level: "3D Modeling & Photorealistic Rendering" },
+        { name: "PHOTOSHOP", level: "Advanced Retouching & Post-Production" },
+        { name: "CORELDRAW", level: "Vector & Laser / CNC Preparation" },
+        { name: "ILLUSTRATOR", level: "Brand Identity & Print Artwork" }
+      ],
+      expertiseAreasTitle: "Areas of Expertise",
+      expertiseAreas: [
+        "Designing, manufacturing, and executing exhibition booths and conference pavilions.",
+        "Fabricating counters, display stands, and retail product display units.",
+        "Building promotional kiosks and branded retail carts.",
+        "Manufacturing promotional gifts, presentation boxes, and custom products.",
+        "Producing signage, 3D sculptures, and promotional interior decor.",
+        "Commercial retail corner setup and complete Fit-Out works.",
+        "Working across diverse fabrication materials and techniques including wood, acrylic, and steel."
+      ],
+      productionDutiesTitle: "Production & Operational Duties",
+      productionDuties: [
+        "Managing the complete production cycle from order intake through final delivery.",
+        "Calculating manufacturing, material, and labor costs and setting execution pricing.",
+        "Preparing production schedules, order timelines, and delivery deadlines.",
+        "Leading work teams, workshops, technicians, and external suppliers.",
+        "Reviewing designs and shop drawings to verify full compliance with requirements.",
+        "Controlling execution quality while minimizing waste, excess inventory, and costs.",
+        "Efficiently managing multiple concurrent projects and orders."
+      ],
+      personalSkillsTitle: "Personal & Leadership Skills",
+      personalSkills: [
+        "Leadership mindset with strong problem-solving skills and end-to-end execution follow-through.",
+        "Managing product development and promotional display campaigns.",
+        "Waste and inventory optimization, repurposing surplus into secondary production lines.",
+        "Directing production of advertising products and promotional installations.",
+        "Comprehensive multi-disciplinary expertise across all listed domains rather than a single field.",
+        "Accurate cost calculation and commercial quotation preparation.",
+        "Proficiency in organizing/scheduling orders and supervising production teams."
+      ],
+      traitsTitle: "Personal Traits",
+      traitsText: "High creative sensibility, exceptional attention to detail, strong commitment to deadlines, disciplined task prioritization, and continuous improvement.",
+      printBtn: "🖨️ Print Curriculum Vitae (Print CV)",
+      whatsappBtn: "Direct WhatsApp Chat 💬",
+      whatsappText: "Hello Eng. Ahmed Karaly, I reviewed your CV and would like to discuss a project."
+    }
+  },
   presets: {
   "studio-noir": {
     "id": "studio-noir",

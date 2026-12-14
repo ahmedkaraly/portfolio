@@ -15,6 +15,7 @@
   // Application State
   const state = {
     lang: 'ar',
+    cvLang: 'ar',
     category: 'all',
     search: '',
     page: 1,
@@ -146,6 +147,7 @@
       feat3Desc: 'تصميم منصات عرض لمنتجات كبرى الشركات العالمية مثل ستاربكس ولورباك وكرافت.',
       feat4Title: 'الإخراج الواقعي وضبط الإضاءة',
       feat4Desc: 'معالجة فيزيائية متقدمة للإضاءة والكاميرات وانعكاسات المواد في محركات الرندر الحديثة.',
+      aboutCvBtn: '📄 استعراض السيرة الذاتية الكاملة (عربي / English)',
       contactTag: 'ابدأ مشروعك القادم',
       contactTitle: 'دعنا نصنع لعلامتك التجارية حضوراً استثنائياً',
       contactDesc: 'سواء كنت تخطط لجناح معرض قادم، أو ترغب في تصميم دروع تذكارية لكبار ضيوفك، أنا هنا لتحويل رؤيتك إلى واقع.',
@@ -153,6 +155,8 @@
       contactBehance: 'ملف بيهانس الرسمي',
       contactCompany: 'الشركة الحالية',
       contactCompanyVal: 'أوت بوكس للتصميم والإنتاج',
+      contactCvLabel: 'السيرة الذاتية الرسمية',
+      contactCvVal: 'استعراض وتحميل الـ CV الكامل (عربي / English)',
       formName: 'الاسم الكريم',
       formEmail: 'البريد الإلكتروني',
       formService: 'نوع الخدمة المطلوبة',
@@ -162,6 +166,10 @@
       serviceOption4: 'استشارة وتصميم عام',
       formMsg: 'تفاصيل المشروع / الاستفسار',
       formSubmit: 'إرسال واستشارة عبر واتساب 💬',
+      footerHome: 'الرئيسية',
+      footerProjects: 'الأعمال',
+      footerStudio: 'محرك الإضاءة',
+      footerCv: 'السيرة الذاتية (CV)',
       footerRights: 'جميع الحقوق محفوظة © 2026 | المصمم أحمد قرعلي (Ahmed Karaly) - أوت بوكس'
     },
     en: {
@@ -227,6 +235,7 @@
       feat3Desc: 'High-impact retail promotional displays for global leaders including Starbucks, Lurpak, and Kraft Heinz.',
       feat4Title: 'Photorealistic Studio Lighting',
       feat4Desc: 'Advanced PBR shaders, HDRI studio rigs, custom IES profiles, and filmic tone-mapping.',
+      aboutCvBtn: '📄 View Full Curriculum Vitae (AR / EN)',
       contactTag: 'Initiate Your Project',
       contactTitle: 'Let’s Create an Extraordinary Brand Experience',
       contactDesc: 'Whether preparing for a major international expo or commissioning VIP sovereign gifts, I bring your grandest visions to life.',
@@ -234,6 +243,8 @@
       contactBehance: 'Official Behance Profile',
       contactCompany: 'Current Studio',
       contactCompanyVal: 'Outbox Design & Production',
+      contactCvLabel: 'Official Curriculum Vitae',
+      contactCvVal: 'View & Print Full CV (Arabic / English)',
       formName: 'Your Full Name',
       formEmail: 'Email Address',
       formService: 'Required Service',
@@ -243,6 +254,10 @@
       serviceOption4: 'Design Consultation & General Inquiries',
       formMsg: 'Project Scope / Requirements',
       formSubmit: 'Submit & Consult via WhatsApp 💬',
+      footerHome: 'Home',
+      footerProjects: 'Works',
+      footerStudio: 'Lighting Lab',
+      footerCv: 'Curriculum Vitae (CV)',
       footerRights: 'All Rights Reserved © 2026 | Designer Ahmed Karaly - Outbox Studio'
     }
   };
@@ -653,6 +668,7 @@
     updateText('#feat3-desc', dict.feat3Desc);
     updateText('#feat4-title', dict.feat4Title);
     updateText('#feat4-desc', dict.feat4Desc);
+    updateText('#about-cv-btn-text', dict.aboutCvBtn);
 
     updateText('#contact-tag', dict.contactTag);
     updateText('#contact-title', dict.contactTitle);
@@ -661,13 +677,22 @@
     updateText('#contact-behance-label', dict.contactBehance);
     updateText('#contact-company-label', dict.contactCompany);
     updateText('#contact-company-val', dict.contactCompanyVal);
+    updateText('#contact-cv-label', dict.contactCvLabel);
+    updateText('#contact-cv-val', dict.contactCvVal);
 
     updateText('#label-form-name', dict.formName);
     updateText('#label-form-email', dict.formEmail);
     updateText('#label-form-service', dict.formService);
     updateText('#label-form-msg', dict.formMsg);
     updateText('#btn-form-submit', dict.formSubmit);
+    updateText('#footer-home-link', dict.footerHome);
+    updateText('#footer-projects-link', dict.footerProjects);
+    updateText('#footer-studio-link', dict.footerStudio);
+    updateText('#footer-cv-link', dict.footerCv);
     updateText('#footer-rights-text', dict.footerRights);
+
+    // Sync CV language with site language and re-render
+    setCvLanguage(lang);
 
     // Re-render marquee and grid with new language
     renderMarquee();
@@ -876,12 +901,182 @@
     }
   }
 
+  // Render Bilingual CV Content inside the CV Modal
+  function renderCv(lang) {
+    const cvSource = data.cv;
+    const container = document.getElementById('cv-paper-container');
+    if (!cvSource || !container) return;
+
+    const cv = cvSource[lang] || cvSource.ar;
+    const isRtl = lang !== 'en';
+    container.setAttribute('dir', isRtl ? 'rtl' : 'ltr');
+
+    const modalTitleEl = document.getElementById('cv-modal-title');
+    const modalSubEl = document.getElementById('cv-modal-sub');
+    if (modalTitleEl) modalTitleEl.textContent = cv.modalTitle;
+    if (modalSubEl) modalSubEl.textContent = cv.modalSub;
+
+    const btnAr = document.getElementById('cv-lang-ar');
+    const btnEn = document.getElementById('cv-lang-en');
+    if (btnAr) btnAr.classList.toggle('active', lang === 'ar');
+    if (btnEn) btnEn.classList.toggle('active', lang === 'en');
+
+    const whatsappUrl = `https://wa.me/201030771069?text=${encodeURIComponent(cv.whatsappText)}`;
+
+    container.innerHTML = `
+      <!-- CV Header -->
+      <div class="cv-header-grid">
+        <div class="cv-identity-block">
+          <img src="${data.profile.avatarUrl}" alt="${cv.name}" class="cv-avatar-thumb">
+          <div>
+            <div class="cv-monogram-pill">AK • ${cv.monogramSub}</div>
+            <h2 class="cv-name-main">${cv.name}</h2>
+            <h3 class="cv-name-en">${cv.secondaryName}</h3>
+            <p class="cv-title-tag">${cv.headline}</p>
+          </div>
+        </div>
+        <div class="cv-badge-univ">
+          <span class="univ-title">${cv.educationLabel}</span>
+          <p class="univ-val">${cv.educationDegree}</p>
+          <p class="univ-sub">${cv.educationDept}</p>
+          <span class="univ-en">${cv.educationGrades}</span>
+        </div>
+      </div>
+
+      <!-- Contact Quick Strip -->
+      <div class="cv-contact-strip">
+        <div class="cv-contact-item">
+          <span>📱</span>
+          <a href="${cv.phoneHref}" dir="ltr">${cv.phoneDisplay}</a>
+        </div>
+        <div class="cv-contact-item">
+          <span>✉️</span>
+          <a href="mailto:${cv.email}" dir="ltr">${cv.email}</a>
+        </div>
+        <div class="cv-contact-item">
+          <span>🎨</span>
+          <a href="${cv.behanceUrl}" target="_blank" rel="noopener noreferrer" dir="ltr">${cv.behanceLabel}</a>
+        </div>
+        <div class="cv-contact-item">
+          <span>🌐</span>
+          <a href="${cv.portfolioUrl}" target="_blank" rel="noopener noreferrer" dir="ltr">${cv.portfolioLabel}</a>
+        </div>
+      </div>
+
+      <!-- Personal Profile Summary Banner -->
+      <div class="cv-summary-banner">
+        <div class="cv-summary-label">${cv.summaryTitle}</div>
+        <h4 class="cv-summary-headline">${cv.summaryHeadline}</h4>
+        <p class="cv-summary-text">${cv.summaryText}</p>
+      </div>
+
+      <!-- Two-Column CV Grid -->
+      <div class="cv-sections-grid">
+        <!-- Column 1: Career History & Key Responsibilities -->
+        <div class="cv-col">
+          <h4 class="cv-col-title">
+            <span>💼</span>
+            <span>${cv.experienceTitle}</span>
+          </h4>
+
+          <div class="cv-timeline">
+            ${cv.experiences.map(exp => `
+              <div class="timeline-card">
+                <div class="timeline-badge-year">${exp.badge}</div>
+                <h5 class="timeline-job">${exp.title}</h5>
+                <div class="timeline-org">${exp.org}</div>
+                <p class="timeline-desc">${exp.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+
+          <h4 class="cv-col-title" style="margin-top: 1.75rem;">
+            <span>📋</span>
+            <span>${cv.responsibilitiesTitle}</span>
+          </h4>
+
+          <div class="cv-responsibilities-list">
+            ${cv.responsibilities.map(item => `
+              <div class="cv-resp-item">
+                <h5 class="cv-resp-title">${item.title}</h5>
+                <p class="cv-resp-desc">${item.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- Column 2: Tools, Expertise Areas, Production Duties, Skills & Traits -->
+        <div class="cv-col">
+          <h4 class="cv-col-title">
+            <span>🛠️</span>
+            <span>${cv.toolsTitle}</span>
+          </h4>
+
+          <div class="cv-skills-box">
+            ${cv.tools.map(tool => `
+              <div class="cv-skill-tag">
+                <span class="skill-name">${tool.name}</span>
+                <span class="skill-level">${tool.level}</span>
+              </div>
+            `).join('')}
+          </div>
+
+          <h4 class="cv-col-title" style="margin-top: 1.5rem;">
+            <span>🎯</span>
+            <span>${cv.expertiseAreasTitle}</span>
+          </h4>
+          <ul class="cv-bullets-list">
+            ${cv.expertiseAreas.map(item => `<li>${item}</li>`).join('')}
+          </ul>
+
+          <h4 class="cv-col-title" style="margin-top: 1.5rem;">
+            <span>⚙️</span>
+            <span>${cv.productionDutiesTitle}</span>
+          </h4>
+          <ul class="cv-bullets-list">
+            ${cv.productionDuties.map(item => `<li>${item}</li>`).join('')}
+          </ul>
+
+          <h4 class="cv-col-title" style="margin-top: 1.5rem;">
+            <span>⭐</span>
+            <span>${cv.personalSkillsTitle}</span>
+          </h4>
+          <ul class="cv-bullets-list">
+            ${cv.personalSkills.map(item => `<li>${item}</li>`).join('')}
+          </ul>
+
+          <div class="cv-traits-box">
+            <h5 class="cv-traits-title">✨ ${cv.traitsTitle}</h5>
+            <p class="cv-traits-text">${cv.traitsText}</p>
+          </div>
+
+          <div class="cv-action-cta" style="margin-top: 1.5rem;">
+            <button type="button" class="btn-primary" onclick="window.print()" style="width: 100%; justify-content: center;">
+              <span>${cv.printBtn}</span>
+            </button>
+            <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; justify-content: center; margin-top: 0.65rem;">
+              <span>${cv.whatsappBtn}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function setCvLanguage(lang) {
+    state.cvLang = lang === 'en' ? 'en' : 'ar';
+    renderCv(state.cvLang);
+  }
+
   // Public API exposed for onclick handlers
   
   function openCvModal() {
+    renderCv(state.cvLang || state.lang || 'ar');
     const cvModal = document.getElementById('cv-modal');
     if (cvModal) {
       cvModal.classList.add('active');
+      const modalBody = cvModal.querySelector('.cv-modal-body');
+      if (modalBody) modalBody.scrollTop = 0;
       document.body.style.overflow = 'hidden';
     }
   }
@@ -897,6 +1092,7 @@
   window.AhmedKaralyApp = {
     openCvModal,
     closeCvModal,
+    setCvLanguage,
     openModal,
     openStudioModal: (id) => openModal(id, true),
     closeModal,
